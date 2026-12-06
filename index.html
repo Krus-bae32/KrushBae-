@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KrushBae - Streaming & Earning</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101322;color:white;font-family:Arial,sans-serif}
+header{background:#191e32;padding:20px;text-align:center}
+header h1{color:#ff4fa3;margin:0}
+nav{display:flex;justify-content:space-around;padding:15px;background:#222941;flex-wrap:wrap;gap:12px}
+nav a{color:white;text-decoration:none}
+main{padding:18px;max-width:800px;margin:auto}
+.welcome{background:linear-gradient(120deg,#762c9d,#e83b88);padding:25px;border-radius:15px}
+h2{margin-top:25px}
+.coins,.panel{background:#202942;padding:18px;border-radius:12px;margin:15px 0}
+button{background:#ed469b;color:white;border:0;padding:12px 18px;border-radius:8px;cursor:pointer}
+.games{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.game{background:#202942;padding:18px;border-radius:12px;text-align:center}
+.game button{margin-top:10px}
+footer{text-align:center;padding:25px;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<h1>❤️ KrushBae</h1>
+<p>Stream • Watch • Play • Earn</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#games">Games</a>
+<a href="#earn">Earn Coins</a>
+<a href="#account">Account</a>
+</nav>
+<main>
+<section id="home" class="welcome">
+<h2>Welcome to KrushBae!</h2>
+<p>Your world of entertainment and rewards.</p>
+<button onclick="alert('Registration will be connected to Supabase next.')">Get Started</button>
+</section>
+<section class="coins">
+<h2>🪙 My Coins</h2>
+<h1 id="coins">0</h1>
+<p>Demo balance — real coin transactions will be connected to Supabase.</p>
+</section>
+<section id="earn">
+<h2>💰 Earn With KrushBae</h2>
+<div class="panel">🎬 Watch Videos</div>
+<div class="panel">👥 Invite Friends</div>
+<div class="panel">📅 Daily Login</div>
+<div class="panel">🎁 Receive Live Gifts</div>
+</section>
+<section id="games">
+<h2>🎮 Games Centre</h2>
+<div class="games">
+<div class="game">🎡<h3>Spin & Win</h3><button onclick="play('Spin & Win')">Play</button></div>
+<div class="game">🧠<h3>Quiz Challenge</h3><button onclick="play('Quiz Challenge')">Play</button></div>
+<div class="game">🎟️<h3>Scratch & Win</h3><button onclick="play('Scratch & Win')">Play</button></div>
+<div class="game">🎁<h3>Lucky Box</h3><button onclick="play('Lucky Box')">Play</button></div>
+<div class="game">⭕<h3>Tic-Tac-Toe</h3><button onclick="play('Tic-Tac-Toe')">Play</button></div>
+<div class="game">🔤<h3>Word Puzzle</h3><button onclick="play('Word Puzzle')">Play</button></div>
+</div>
+</section>
+<section id="account">
+<h2>👤 My Account</h2>
+<div class="panel">
+<p>Registration and login</p>
+<p>Referral links</p>
+<p>Bank and USDT withdrawals</p>
+<p>Agency dashboard</p>
+</div>
+</section>
+</main>
+<footer>© 2026 KrushBae. All rights reserved.</footer>
+<script>
+function play(game){
+alert(game+' will be activated in the next development step.');
+}
+</script>
+</body>
+</html>
