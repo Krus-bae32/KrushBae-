@@ -80,9 +80,18 @@ alert(game+' will be activated in the next development step.');
 }
 </script>
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-https://vpchowjquyiiconpxmld.supabase.co
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = "https://vpchowjquyiiconpxmld.supabase.co";
+
+const SUPABASE_KEY = "PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
 </script>
-  sb_publishable_Bm4-YoPNY_UGYALS2f8i4A_piz6JACC
+
+  
 </body>
 </html>
